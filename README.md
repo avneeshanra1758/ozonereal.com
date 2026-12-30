@@ -51,3 +51,6 @@ If upgrading an older install, also import:
 
 - New listings start as **pending** until an admin approves them.
 - Seed listings use Unsplash image URLs; uploaded images go to `uploads/properties/`.
+
+
+Live demo: https://ozonereal.com/
